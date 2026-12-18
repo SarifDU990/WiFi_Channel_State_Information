@@ -1,0 +1,289 @@
+{
+  "within_session_split": {
+    "n_train": 248,
+    "n_test": 88,
+    "models": {
+      "Random Forest": {
+        "accuracy": 0.9886363636363636,
+        "precision_macro": 0.9868421052631579,
+        "recall_macro": 0.9886363636363636,
+        "f1_macro": 0.9874292897548711,
+        "train_time_ms": 550.1822000001084,
+        "infer_ms_per_sample": 0.2790931818181393,
+        "confusion_matrix": [
+          [
+            25,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            21,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            23,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            18
+          ]
+        ],
+        "report": "              precision    recall  f1-score   support\n\n       empty     1.0000    1.0000    1.0000        25\n     walking     1.0000    0.9545    0.9767        22\n     sitting     1.0000    1.0000    1.0000        23\n    standing     0.9474    1.0000    0.9730        18\n\n    accuracy                         0.9886        88\n   macro avg     0.9868    0.9886    0.9874        88\nweighted avg     0.9892    0.9886    0.9887        88\n",
+        "top_features": [
+          [
+            "phase_band7_std",
+            0.057157698223815195
+          ],
+          [
+            "phase_band6_mean",
+            0.039058543067849796
+          ],
+          [
+            "amp_band11_mean",
+            0.038049925537966406
+          ],
+          [
+            "amp_band8_mean",
+            0.03413881086320845
+          ],
+          [
+            "phase_band8_std",
+            0.03263680427900529
+          ],
+          [
+            "amp_band5_mean",
+            0.03121722350127549
+          ],
+          [
+            "amp_band7_mean",
+            0.028570954745304387
+          ],
+          [
+            "phase_band5_mean",
+            0.027971258433403062
+          ],
+          [
+            "amp_band7_std",
+            0.026572008953412246
+          ],
+          [
+            "phase_band9_mean",
+            0.026533389872274955
+          ]
+        ]
+      },
+      "SVM (RBF)": {
+        "accuracy": 0.9545454545454546,
+        "precision_macro": 0.9546703296703297,
+        "recall_macro": 0.9555335968379447,
+        "f1_macro": 0.9525988717165188,
+        "train_time_ms": 8.345899999767425,
+        "infer_ms_per_sample": 0.027472727274677956,
+        "confusion_matrix": [
+          [
+            25,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            20,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            21,
+            2
+          ],
+          [
+            0,
+            0,
+            0,
+            18
+          ]
+        ],
+        "report": "              precision    recall  f1-score   support\n\n       empty     0.9615    1.0000    0.9804        25\n     walking     1.0000    0.9091    0.9524        22\n     sitting     1.0000    0.9130    0.9545        23\n    standing     0.8571    1.0000    0.9231        18\n\n    accuracy                         0.9545        88\n   macro avg     0.9547    0.9555    0.9526        88\nweighted avg     0.9599    0.9545    0.9549        88\n",
+        "top_features": []
+      },
+      "Gradient Boosting": {
+        "accuracy": 0.9659090909090909,
+        "precision_macro": 0.9711538461538461,
+        "recall_macro": 0.9659090909090909,
+        "f1_macro": 0.9664011946241912,
+        "train_time_ms": 3769.881699999587,
+        "infer_ms_per_sample": 0.03398409090881283,
+        "confusion_matrix": [
+          [
+            25,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            19,
+            3,
+            0
+          ],
+          [
+            0,
+            0,
+            23,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            18
+          ]
+        ],
+        "report": "              precision    recall  f1-score   support\n\n       empty     1.0000    1.0000    1.0000        25\n     walking     1.0000    0.8636    0.9268        22\n     sitting     0.8846    1.0000    0.9388        23\n    standing     1.0000    1.0000    1.0000        18\n\n    accuracy                         0.9659        88\n   macro avg     0.9712    0.9659    0.9664        88\nweighted avg     0.9698    0.9659    0.9657        88\n",
+        "top_features": [
+          [
+            "amp_band8_mean",
+            0.16397541866533952
+          ],
+          [
+            "phase_band7_std",
+            0.13602975739165737
+          ],
+          [
+            "amp_band5_mean",
+            0.11823636622452374
+          ],
+          [
+            "amp_band4_std",
+            0.08484013327657047
+          ],
+          [
+            "amp_pca12_ratio",
+            0.07431593898817371
+          ],
+          [
+            "amp_band9_mean",
+            0.06341416235863509
+          ],
+          [
+            "phase_band5_mean",
+            0.05467635491718033
+          ],
+          [
+            "phase_band8_std",
+            0.053871243651092415
+          ],
+          [
+            "phase_band4_std",
+            0.04165405375720286
+          ],
+          [
+            "amp_band11_std",
+            0.03540957334579528
+          ]
+        ]
+      },
+      "MLP Neural Net": {
+        "accuracy": 0.9204545454545454,
+        "precision_macro": 0.9299999999999999,
+        "recall_macro": 0.9219367588932806,
+        "f1_macro": 0.916860465116279,
+        "train_time_ms": 514.6724999999606,
+        "infer_ms_per_sample": 0.011357954545846123,
+        "confusion_matrix": [
+          [
+            25,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            18,
+            0,
+            4
+          ],
+          [
+            0,
+            0,
+            20,
+            3
+          ],
+          [
+            0,
+            0,
+            0,
+            18
+          ]
+        ],
+        "report": "              precision    recall  f1-score   support\n\n       empty     1.0000    1.0000    1.0000        25\n     walking     1.0000    0.8182    0.9000        22\n     sitting     1.0000    0.8696    0.9302        23\n    standing     0.7200    1.0000    0.8372        18\n\n    accuracy                         0.9205        88\n   macro avg     0.9300    0.9219    0.9169        88\nweighted avg     0.9427    0.9205    0.9235        88\n",
+        "top_features": []
+      }
+    }
+  },
+  "cross_session_split": {
+    "All_84_Features": {
+      "Random Forest": {
+        "ses3_to_ses4_acc": 0.1784037558685446,
+        "ses4_to_ses3_acc": 0.2012987012987013,
+        "mean_acc": 0.18985122858362297,
+        "mean_f1": 0.11224072910119422
+      },
+      "SVM (RBF)": {
+        "ses3_to_ses4_acc": 0.14084507042253522,
+        "ses4_to_ses3_acc": 0.2012987012987013,
+        "mean_acc": 0.17107188586061828,
+        "mean_f1": 0.10133467752463099
+      },
+      "Gradient Boosting": {
+        "ses3_to_ses4_acc": 0.28169014084507044,
+        "ses4_to_ses3_acc": 0.07142857142857142,
+        "mean_acc": 0.17655935613682094,
+        "mean_f1": 0.1054027328299173
+      },
+      "MLP Neural Net": {
+        "ses3_to_ses4_acc": 0.1784037558685446,
+        "ses4_to_ses3_acc": 0.2012987012987013,
+        "mean_acc": 0.18985122858362297,
+        "mean_f1": 0.13001978304160988
+      }
+    },
+    "Dynamic_34_Features": {
+      "Random Forest": {
+        "ses3_to_ses4_acc": 0.08450704225352113,
+        "ses4_to_ses3_acc": 0.2597402597402597,
+        "mean_acc": 0.17212365099689042,
+        "mean_f1": 0.16555590100420117
+      },
+      "SVM (RBF)": {
+        "ses3_to_ses4_acc": 0.10328638497652583,
+        "ses4_to_ses3_acc": 0.24675324675324675,
+        "mean_acc": 0.1750198158648863,
+        "mean_f1": 0.152122854959857
+      },
+      "Gradient Boosting": {
+        "ses3_to_ses4_acc": 0.20657276995305165,
+        "ses4_to_ses3_acc": 0.24675324675324675,
+        "mean_acc": 0.2266630083531492,
+        "mean_f1": 0.19225263982172341
+      },
+      "MLP Neural Net": {
+        "ses3_to_ses4_acc": 0.13145539906103287,
+        "ses4_to_ses3_acc": 0.17532467532467533,
+        "mean_acc": 0.1533900371928541,
+        "mean_f1": 0.16443558128455044
+      }
+    }
+  },
+  "best_within_model": "Random Forest"
+}

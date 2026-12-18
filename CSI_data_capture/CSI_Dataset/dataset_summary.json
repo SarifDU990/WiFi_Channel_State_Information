@@ -1,0 +1,29 @@
+{
+  "target_mac": "CA:32:FD:64:4B:C1",
+  "target_csi_length": 384,
+  "sessions_included": [
+    "3",
+    "4"
+  ],
+  "window_size": 16,
+  "step_size": 4,
+  "active_subcarriers": 166,
+  "total_windows": 367,
+  "n_features": 84,
+  "class_window_counts": {
+    "empty": 103,
+    "walking": 93,
+    "sitting": 93,
+    "standing": 78
+  },
+  "files_included": [
+    "CSI_empty_S01_ses3_20261216_122812.csv",
+    "CSI_empty_S01_ses4_20261216_123607.csv",
+    "CSI_walking_S01_ses3_20261216_122906.csv",
+    "CSI_walking_S01_ses4_20261216_123706.csv",
+    "CSI_sitting_S01_ses3_20261216_122955.csv",
+    "CSI_sitting_S01_ses4_20261216_123802.csv",
+    "CSI_standing_S01_ses3_20261216_123055.csv",
+    "CSI_standing_S01_ses4_20261216_123850.csv"
+  ]
+}
